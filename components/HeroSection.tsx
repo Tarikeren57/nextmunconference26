@@ -82,7 +82,7 @@ export default function HeroSection({ onOpenApply }: HeroSectionProps) {
           className="mb-6 sm:mb-8"
         >
           <Image 
-            src="/logo-perfect-v2.png" 
+            src="/logo-perfect-v3.png" 
             alt="Next Conference'27 Logo" 
             width={180} 
             height={180} 
