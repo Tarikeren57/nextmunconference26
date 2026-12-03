@@ -15,15 +15,15 @@ const details: DetailItem[] = [
   {
     icon: Calendar,
     label: "Conference Dates",
-    value: "December 11–14, 2026",
+    value: "January 16–19, 2027",
     sub: "4 Days of Diplomacy",
   },
   {
     icon: MapPin,
     label: "Main Venue",
-    value: "İbn Haldun Üniversitesi",
+    value: "Haliç Üniversitesi",
     sub: "Istanbul, Türkiye",
-    href: "https://www.google.com/maps/search/?api=1&query=%C4%B0bn+Haldun+%C3%9Cniversitesi+Ba%C5%9Fak%C5%9Fehir+Yerle%C5%9Fkesi",
+    href: "https://www.google.com/maps/search/?api=1&query=Hali%C3%A7+%C3%9Cniversitesi+5.+Levent+Kamp%C3%BCs%C3%BC",
   },
   {
     icon: Building2,
@@ -127,11 +127,11 @@ export default function DetailsSection() {
             <p className="text-gray-400 text-sm">Four days of rigorous debate and international collaboration.</p>
           </div>
           <div className="flex-1 w-full flex justify-between items-center">
-            {["Dec 11", "Dec 12", "Dec 13", "Dec 14"].map((day, i) => (
+            {["Jan 16", "Jan 17", "Jan 18", "Jan 19"].map((day, i) => (
               <div key={day} className="flex flex-col items-center relative group w-1/4">
                 <div className="w-3 h-3 rounded-full bg-charcoal-700 group-hover:bg-brand transition-colors mb-4 z-10 relative" />
                 <p className="font-bold text-gray-300 text-xs sm:text-sm tracking-wider">{day}</p>
-                <p className="text-gray-600 text-[10px] sm:text-xs mt-1">2026</p>
+                <p className="text-gray-600 text-[10px] sm:text-xs mt-1">2027</p>
                 {i < 3 && (
                   <div className="absolute top-1.5 left-[50%] w-full h-px bg-charcoal-800" />
                 )}

@@ -83,7 +83,7 @@ export default function HeroSection({ onOpenApply }: HeroSectionProps) {
         >
           <Image 
             src="/logo-perfect-v2.png" 
-            alt="Next Conference'26 Logo" 
+            alt="Next Conference'27 Logo" 
             width={180} 
             height={180} 
             className="w-32 sm:w-40 md:w-48 h-auto object-contain"
@@ -114,7 +114,7 @@ export default function HeroSection({ onOpenApply }: HeroSectionProps) {
         >
           <h1 className="font-serif text-3xl sm:text-5xl md:text-6xl lg:text-7xl text-white tracking-wide mb-10 sm:mb-12 leading-[1.2] sm:leading-[1.15]">
             WELCOME TO NEXT <br className="hidden sm:block" />
-            CONFERENCE'26
+            CONFERENCE'27
           </h1>
         </motion.div>
 

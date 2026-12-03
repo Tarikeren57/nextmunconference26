@@ -204,7 +204,7 @@ export default function CommitteesSection() {
           className="mb-16 md:mb-24 flex flex-col items-start border-l-2 border-brand pl-6 sm:pl-8"
         >
           <span className="text-[10px] sm:text-xs font-semibold tracking-[0.3em] uppercase text-gray-500 mb-2">
-            2026 Program
+            2027 Program
           </span>
           <h2 className="font-bold text-3xl sm:text-4xl md:text-5xl uppercase text-white tracking-tight">
             Committees

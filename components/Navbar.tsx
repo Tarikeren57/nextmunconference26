@@ -54,7 +54,7 @@ export default function Navbar({ onOpenApply }: NavbarProps) {
               NEXT
             </span>
             <span className="font-light text-xl sm:text-2xl text-brand tracking-widest">
-              CONFERENCE&apos;26
+              CONFERENCE&apos;27
             </span>
           </a>
 

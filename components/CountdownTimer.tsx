@@ -11,7 +11,7 @@ interface TimeLeft {
 }
 
 function getTimeLeft(): TimeLeft {
-  const target = new Date("2026-12-11T09:00:00+03:00").getTime();
+  const target = new Date("2027-01-16T09:00:00+03:00").getTime();
   const now = Date.now();
   const diff = Math.max(0, target - now);
 

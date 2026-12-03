@@ -13,13 +13,13 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: "NEXT MUN'26 | Next Conference",
+  title: "NEXT MUN'27 | Next Conference",
   description:
-    "Model United Nations Conference — December 11–14, 2026 at İbn Haldun Üniversitesi. Organized by 15 Temmuz Şehitleri AİHL.",
-  keywords: ["MUN", "Model United Nations", "NEXT MUN", "Next Conference", "2026"],
+    "Model United Nations Conference — January 16–19, 2027 at Haliç Üniversitesi. Organized by 15 Temmuz Şehitleri AİHL.",
+  keywords: ["MUN", "Model United Nations", "NEXT MUN", "Next Conference", "2027"],
   openGraph: {
-    title: "NEXT MUN'26 | Next Conference",
-    description: "Where the future meets diplomacy. December 11–14, 2026.",
+    title: "NEXT MUN'27 | Next Conference",
+    description: "Where the future meets diplomacy. January 16–19, 2027.",
     type: "website",
   },
 };

@@ -66,7 +66,7 @@ export default function ApplyModal({ isOpen, onClose }: ApplyModalProps) {
                   Apply Now
                 </h3>
                 <p className="text-xs text-gray-400 mt-1 uppercase tracking-widest">
-                  NEXT CONFERENCE'26 Applications
+                  NEXT CONFERENCE'27 Applications
                 </p>
               </div>
               <button

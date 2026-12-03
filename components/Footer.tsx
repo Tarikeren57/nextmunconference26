@@ -59,7 +59,7 @@ export default function Footer() {
                 NEXT
               </p>
               <p className="font-light text-2xl text-brand tracking-widest uppercase">
-                CONFERENCE&apos;26
+                CONFERENCE&apos;27
               </p>
             </div>
             <p className="text-gray-400 text-sm leading-relaxed mb-8 pr-4">
@@ -67,14 +67,14 @@ export default function Footer() {
               together delegates to debate, negotiate, and shape tomorrow.
             </p>
             <div className="space-y-2 border-l-2 border-charcoal-800 pl-4">
-              <p className="text-gray-500 text-[10px] tracking-widest uppercase font-semibold">December 11–14, 2026</p>
+              <p className="text-gray-500 text-[10px] tracking-widest uppercase font-semibold">January 16–19, 2027</p>
               <a 
-                href="https://www.google.com/maps/search/?api=1&query=%C4%B0bn+Haldun+%C3%9Cniversitesi+Ba%C5%9Fak%C5%9Fehir+Yerle%C5%9Fkesi" 
+                href="https://www.google.com/maps/search/?api=1&query=Hali%C3%A7+%C3%9Cniversitesi+5.+Levent+Kamp%C3%BCs%C3%BC" 
                 target="_blank" 
                 rel="noopener noreferrer" 
                 className="block text-gray-500 hover:text-brand transition-colors text-[10px] tracking-widest uppercase font-semibold"
               >
-                İbn Haldun Üniversitesi
+                Haliç Üniversitesi
               </a>
               <p className="text-gray-500 text-[10px] tracking-widest uppercase font-semibold">Istanbul, Türkiye</p>
             </div>
@@ -149,7 +149,7 @@ export default function Footer() {
         {/* Footer Bottom */}
         <div className="mt-20 pt-8 border-t border-charcoal-900 flex flex-col md:flex-row items-center justify-between gap-6">
           <p className="text-gray-600 text-[10px] tracking-widest uppercase font-semibold">
-            &copy; 2026 NEXT CONFERENCE — All rights reserved.
+            &copy; 2027 NEXT CONFERENCE — All rights reserved.
           </p>
           <div className="flex items-center gap-4">
             <a
