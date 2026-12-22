@@ -13,6 +13,7 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://www.nextconference27.com.tr"),
   title: "NEXT CONFERENCE'27",
   description:
     "Model United Nations Conference — January 16–19, 2027 at Haliç Üniversitesi. Organized by 15 Temmuz Şehitleri AİHL.",
@@ -20,6 +21,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "NEXT CONFERENCE'27",
     description: "Where the future meets diplomacy. January 16–19, 2027.",
+    url: "https://www.nextconference27.com.tr",
     type: "website",
   },
 };
